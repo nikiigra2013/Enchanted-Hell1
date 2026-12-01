@@ -26,7 +26,7 @@ import java.util.Map;
  * а на уровнях IV-V не гасится и эффектом «Огнестойкость».
  */
 public class HellEnchant implements ModInitializer {
-    private static final Identifier HELL_ID = Identifier.of(DemonTotemMod.MOD_ID, "hell");
+    private static final Identifier HELL_ID = Identifier.of("demontotem", "hell");
 
     // ====== НАСТРОЙКИ (индекс 0 = уровень I, ... индекс 4 = уровень V) ======
     /** Длительность горения в секундах. */
