@@ -3,16 +3,14 @@
   "id": "demontotem",
   "version": "1.0.0",
   "name": "Demon Totem",
-  "description": "Тотем демона и Зачарование ада для мечей и булавы.",
+  "description": "Зачарование ада для мечей и булавы.",
   "authors": ["Author"],
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.example.demontotem.DemonTotemMod",
       "com.example.demontotem.HellEnchant"
-    ],
-    "client": ["com.example.demontotem.DemonTotemClient"]
+    ]
   },
   "depends": {
     "fabricloader": ">=0.18.0",
